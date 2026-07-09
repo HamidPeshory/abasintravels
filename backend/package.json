@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "build": "cd ../frontend && npm install && npm run build && cd ../backend && rm -rf public && cp -r ../frontend/out public && rm -rf public/contact public/_not-found"
   },
   "dependencies": {
     "cloudinary": "^2.5.1",

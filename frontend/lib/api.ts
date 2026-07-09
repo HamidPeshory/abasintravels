@@ -1,5 +1,3 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL;
-
 export interface InquiryData {
   fullName: string;
   email: string;
@@ -16,7 +14,7 @@ export interface ApiResponse<T> {
 }
 
 export async function submitInquiry(data: InquiryData): Promise<ApiResponse<any>> {
-  const res = await fetch(`${API_URL}/api/inquiries`, {
+  const res = await fetch("/api/inquiries", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(data),
@@ -32,6 +30,6 @@ export async function submitInquiry(data: InquiryData): Promise<ApiResponse<any>
 }
 
 export async function getInquiries(): Promise<ApiResponse<any[]>> {
-  const res = await fetch(`${API_URL}/api/inquiries`);
+  const res = await fetch("/api/inquiries");
   return res.json();
 }
