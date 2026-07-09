@@ -38,8 +38,6 @@
 | cors | ^2.8.5 | CORS |
 | dotenv | ^16.4.7 | Env vars |
 | cloudinary | ^2.5.1 | Image hosting |
-| multer | ^1.4.5-lts.1 | File upload |
-| multer-storage-cloudinary | ^4.0.0 | Multer→Cloudinary |
 | nodemon | ^3.1.9 | Dev auto-restart |
 | **Module system** | module | ES Modules |
 
