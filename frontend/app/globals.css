@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Colors */
+  --color-brand-primary: #0d9488;
+  --color-brand-primary-light: #14b8a6;
+  --color-brand-primary-dark: #0f766e;
+  --color-brand-accent: #d97706;
+  --color-brand-accent-light: #f59e0b;
+
+  /* Surfaces - Light Mode (warm off-white) */
+  --color-surface: #faf9f6;
+  --color-surface-card: #ffffff;
+  --color-surface-muted: #f5f3ef;
+  --color-surface-elevated: #ffffff;
+
+  /* Text */
+  --color-text-primary: #1e293b;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94a3b8;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border: #e8e5e0;
+  --color-border-hover: #d4d0ca;
+}
+
+.dark {
+  /* Surfaces - Dark Mode (charcoal-slate) */
+  --color-surface: #0f172a;
+  --color-surface-card: #1e293b;
+  --color-surface-muted: #1a2332;
+  --color-surface-elevated: #253347;
+
+  /* Text */
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #0f172a;
+
+  /* Borders */
+  --color-border: #2d3a4f;
+  --color-border-hover: #3d4f66;
+}
+
+@theme inline {
+  /* Brand */
+  --color-brand-primary: var(--color-brand-primary);
+  --color-brand-primary-light: var(--color-brand-primary-light);
+  --color-brand-primary-dark: var(--color-brand-primary-dark);
+  --color-brand-accent: var(--color-brand-accent);
+  --color-brand-accent-light: var(--color-brand-accent-light);
+
+  /* Surfaces */
+  --color-surface: var(--color-surface);
+  --color-surface-card: var(--color-surface-card);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-surface-elevated: var(--color-surface-elevated);
+
+  /* Text */
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+
+  /* Borders */
+  --color-border: var(--color-border);
+  --color-border-hover: var(--color-border-hover);
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--color-brand-primary);
+  color: var(--color-text-inverse);
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: rgba(250, 249, 246, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(232, 229, 224, 0.5);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dark .glass-card {
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.8);
+  border-color: rgba(13, 148, 136, 0.3);
+}
+
+.dark .glass-card:hover {
+  background: rgba(30, 41, 59, 0.8);
+  border-color: rgba(13, 148, 136, 0.3);
+}
