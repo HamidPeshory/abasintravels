@@ -1,0 +1,12 @@
+{
+  "name": "abasin-travels",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-context.js",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.0.0"
+  }
+}
